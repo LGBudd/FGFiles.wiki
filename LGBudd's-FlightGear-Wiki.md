@@ -1,5 +1,5 @@
 # Currently working on:
-## 1. **Groundnets** for various airports, primarily in Wisconsin and Michigan. These include:
+## **Groundnets** for various airports, primarily in Wisconsin and Michigan. These include:
 ### WI and MI airports
 * ### KMKE (Milwaukee, WI) ****Completed 10/24/2019****
 * ### KDTW (Detroit, MI)    Preliminary completed July 2019
@@ -26,6 +26,6 @@
 * ### KDFW (Dallas-Forth Worth)    Preliminary completed July 2019
 * ### KLGA (Ben Gurion, Tel Aviv)    Preliminary completed July 2019  
 
-## 2. **NLCD Scenery**, built using TerraGear, for Michigan and Wisconsin. 
+## **NLCD Scenery**, built using TerraGear, for Michigan and Wisconsin. 
 ### Status:
 ESRI Shapefiles being smoothed
